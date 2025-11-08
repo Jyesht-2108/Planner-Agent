@@ -1,0 +1,5 @@
+{
+  "user_id": "test-user-123",
+  "session_id": "test-session-456",
+  "message_text": "Train a PyTorch model to classify tomato leaf diseases"
+}
